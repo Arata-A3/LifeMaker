@@ -1,7 +1,7 @@
 {
     "name": "LifeMaker",
     "short_name": "LifeMaker",
-    "description": "スマホで遊ぶ模様替えゲーム",
+    "description": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
     "lang": "ja",
     "start_url": "./",
     "scope": "./",
