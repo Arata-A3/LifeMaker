@@ -1,7 +1,7 @@
 // LifeMaker（2D 版）: 斜め上から見た部屋に家具を置き、住人が暮らす。
 // 絵は画像生成AIで作り、tools/cut_sprites.py で img/ に書き出したものを使う（作り方は art/README.md）。
 
-const APP_VERSION = '0.17.0';
+const APP_VERSION = '0.29'; // version.json と index.html の ?v= も同じ値にする
 const SAVE_KEY = 'lifemaker2d_save';
 const SAVE_VERSION = 4; // 2: 小物・壁掛け・色合いを追加 / 3: 色合いを部分ごとに / 4: お金・持ち物・ゲームの中の日・お店
 
@@ -2440,6 +2440,7 @@ loadGame();
 applyAppearance();
 renderCatalog();
 document.getElementById('version').textContent = `v${APP_VERSION}`;
+VersionHistory.attach(document.getElementById('version'), 'version.json');
 resize();
 const ready = loadAll().then(() => {
     // 壁掛けの高さの範囲は絵から決まるので、絵を読んでから直す
